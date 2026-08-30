@@ -1,8 +1,10 @@
+
+
 ## build
 make
 
 ## run
-./yoyobot -config config.json
+./yoyobot -config configs/config.json
 
 ## import days
 ```
